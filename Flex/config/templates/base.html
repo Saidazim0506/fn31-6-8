@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+{% include 'components/head.html' %}
+
+<body class="index-page">
+
+  {% include 'components/header.html' %}
+
+  {% block 'main' %}
+  {% endblock %}
+
+  {% include 'components/footer.html' %}
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+ {% include 'components/scripts.html' %}
+
+</body>
+
+</html>

@@ -1,0 +1,20 @@
+{% extends 'bace.html' %}
+{% load static %}
+{% block main %}
+    <main class="main">
+      <!--=============== BREADCRUMB ===============-->
+      {% include 'components/detail_html/breadcrumb.html' %}
+
+      <!--=============== DETAILS ===============-->
+     {% include 'components/detail_html/detail.html' %}
+
+      <!--=============== DETAILS TAB ===============-->
+     {% include 'components/detail_html/detail_tab.html' %}
+
+      <!--=============== PRODUCTS ===============-->
+      {% include 'components/detail_html/product.html' %}
+
+      <!--=============== NEWSLETTER ===============-->
+      {% include 'components/detail_html/news_letter.html' %}
+    </main>
+{% endblock %}
